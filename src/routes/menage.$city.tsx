@@ -15,7 +15,10 @@ export const Route = createFileRoute("/menage/$city")({
     return city;
   },
   head: ({ loaderData }) => {
-    if (!loaderData) return { meta: [] };
+    if (!loaderData) return { meta: [
+      { title: "Ville non desservie | M.L Excellence" },
+      { name: "robots", content: "noindex, follow" },
+    ] };
     const c = loaderData;
     const url = `${BASE}/menage/${c.slug}`;
     const title = c.metaTitle ?? `Ménage ${c.name} | M.L Excellence`;

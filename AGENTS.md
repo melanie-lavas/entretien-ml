@@ -7,3 +7,5 @@
 - Permanently redirect retired local-sector URLs to the closest retained local page and remove them from shared city data, so old search links keep working without promoting removed sectors.
 - Keep official social URLs in one browser-safe module and render their navigation in the root shell, so every public page links to the same business profiles.
 - Generate local pages, related-city links and sitemap entries from the shared city catalogue, so confirmed coverage stays consistent without duplicate routes.
+
+- Use a non-nested service-detail route (`services_.$slug`) so the public service URLs keep their own content and canonical without inheriting the services overview.

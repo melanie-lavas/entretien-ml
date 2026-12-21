@@ -62,8 +62,8 @@ export const Route = createFileRoute("/")({
           email: "info.mlexcellance@gmail.com",
           telephone: "+1-819-996-9022",
           url: "https://mlentretien.com/",
-          image: "https://mlentretien.com/og-image.jpg",
-          logo: "https://mlentretien.com/og-image.jpg",
+          image: "https://mlentretien.com/og-home.jpg",
+          logo: `https://mlentretien.com${logoAsset.url}`,
           slogan: "La propreté, notre excellence.",
           address: {
             "@type": "PostalAddress",
@@ -96,9 +96,9 @@ export const Route = createFileRoute("/")({
             "@type": "OfferCatalog",
             name: "Services M.L Excellence",
             itemListElement: [
-              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ménage après chantier / après construction", areaServed: "Bécancour" } },
-              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ménage résidentiel — ponctuel", areaServed: "Bécancour" } },
-              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Contrat d'entretien résidentiel récurrent", areaServed: "Bécancour" } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ménage après chantier / après construction", areaServed: CITIES.map((city) => ({ "@type": "City", name: city.name })) } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ménage résidentiel — ponctuel", areaServed: CITIES.map((city) => ({ "@type": "City", name: city.name })) } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Contrat d'entretien résidentiel récurrent", areaServed: CITIES.map((city) => ({ "@type": "City", name: city.name })) } },
             ],
           },
           sameAs: Object.values(BUSINESS_LINKS),

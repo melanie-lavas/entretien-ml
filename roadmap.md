@@ -7,3 +7,6 @@
 
 - [x] Actualiser les secteurs confirmés, enrichir Nicolet et créer les pages Drummondville et Trois-Rivières.
 - [x] Harmoniser les liens officiels Google, Facebook et Instagram sur les pages publiques et vérifier les pages locales.
+
+- [x] Corriger l’affichage et les adresses principales des pages de services; vérifier les 16 pages du sitemap et les erreurs 404.
+- [x] Harmoniser les métadonnées régionales et les données structurées sans modifier le design ni les coordonnées.

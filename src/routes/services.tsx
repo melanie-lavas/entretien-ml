@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { CITIES } from "@/lib/seo-locations";
 import logoAsset from "@/assets/ml-excellence-logo.png.asset.json";
 import { Home, Sparkles, Check, Building2, Mail, ArrowLeft, ShieldCheck, HardHat } from "lucide-react";
 
@@ -88,23 +89,21 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Services M.L Excellence à Bécancour et Nicolet : ménage après chantier et ménage résidentiel. Soumission gratuite.",
+          "Ménage résidentiel, grand ménage et nettoyage après construction en Mauricie et au Centre-du-Québec. Consultez les services et demandez une soumission.",
       },
       { name: "geo.region", content: "CA-QC" },
       { name: "geo.placename", content: "Bécancour, Nicolet" },
-      { property: "og:title", content: "Services de ménage à Bécancour — M.L Excellence" },
+      { property: "og:title", content: "Services de ménage Mauricie & Centre-du-Québec | M.L Excellence" },
       {
         property: "og:description",
         content:
-          "Après chantier et résidentiel à Bécancour et Nicolet. Prix selon le service — soumission gratuite et sans engagement.",
+          "Ménage résidentiel et après construction en Mauricie et au Centre-du-Québec. Prix selon le service, soumission gratuite et sans engagement.",
       },
       { property: "og:url", content: "https://mlentretien.com/services" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://mlentretien.com/og-image.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Services de ménage Bécancour — M.L Excellence" },
-      { name: "twitter:description", content: "Après chantier et résidentiel à Bécancour et Nicolet. Soumission gratuite." },
-      { name: "twitter:image", content: "https://mlentretien.com/og-image.jpg" },
+      { name: "twitter:title", content: "Services de ménage Mauricie & Centre-du-Québec | M.L Excellence" },
+      { name: "twitter:description", content: "Ménage résidentiel et après construction en Mauricie et au Centre-du-Québec. Soumission gratuite." },
     ],
     links: [{ rel: "canonical", href: "https://mlentretien.com/services" }],
     scripts: [
@@ -124,7 +123,7 @@ export const Route = createFileRoute("/services")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ItemList",
-          name: "Services de propreté M.L Excellence à Bécancour",
+          name: "Services de propreté M.L Excellence en Mauricie et au Centre-du-Québec",
           itemListElement: SERVICES.map((s, i) => ({
             "@type": "ListItem",
             position: i + 1,
@@ -132,10 +131,7 @@ export const Route = createFileRoute("/services")({
               "@type": "Service",
               name: s.title,
               provider: { "@id": "https://mlentretien.com/#business" },
-              areaServed: [
-                { "@type": "City", name: "Bécancour" },
-                    { "@type": "City", name: "Nicolet" },
-              ],
+              areaServed: CITIES.map((city) => ({ "@type": "City", name: city.name })),
             },
           })),
         }),

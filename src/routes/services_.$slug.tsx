@@ -6,14 +6,17 @@ import { Sparkles, Check, Mail, Phone, ArrowLeft } from "lucide-react";
 
 const BASE = "https://mlentretien.com";
 
-export const Route = createFileRoute("/services/$slug")({
+export const Route = createFileRoute("/services_/$slug")({
   loader: ({ params }) => {
     const svc = getServiceBySlug(params.slug);
     if (!svc) throw notFound();
     return svc;
   },
   head: ({ loaderData }) => {
-    if (!loaderData) return { meta: [] };
+    if (!loaderData) return { meta: [
+      { title: "Service introuvable | M.L Excellence" },
+      { name: "robots", content: "noindex, follow" },
+    ] };
     const s = loaderData;
     const url = `${BASE}/services/${s.slug}`;
     return {
