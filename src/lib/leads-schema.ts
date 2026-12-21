@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const LEAD_SECTEURS = ["Nicolet", "Saint-Grégoire", "Bécancour (autre secteur)", "Saint-Léonard-d’Aston", "Saint-Célestin", "Saint-Pierre-les-Becquets", "Saint-Sylvère", "Autre secteur"] as const;
+export const LEAD_SECTEURS = ["Nicolet", "Saint-Grégoire", "Bécancour (autre secteur)", "Saint-Léonard-d’Aston", "Saint-Célestin", "Saint-Pierre-les-Becquets", "Saint-Sylvère", "Drummondville", "Trois-Rivières", "Autre secteur"] as const;
 export const LEAD_BESOINS = ["Ménage après chantier / construction", "Entretien régulier résidentiel", "Grand ménage", "Ménage avant vente / fin de bail", "Commercial", "Autre"] as const;
 export const LEAD_FREQUENCES = ["Chaque semaine", "Aux 2 semaines", "Chaque mois", "Une seule fois", "À déterminer"] as const;
 export const leadSchema = z.object({

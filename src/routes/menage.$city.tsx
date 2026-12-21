@@ -27,8 +27,10 @@ export const Route = createFileRoute("/menage/$city")({
         { name: "keywords", content: `ménage ${c.name}, entretien ménager ${c.name}, nettoyage après construction ${c.name}, ménage après rénovation ${c.name}, M.L Excellence ${c.name}` },
         { name: "geo.region", content: "CA-QC" },
         { name: "geo.placename", content: `${c.name}, ${c.region}, Québec` },
-        { name: "geo.position", content: `${c.lat};${c.lng}` },
-        { name: "ICBM", content: `${c.lat}, ${c.lng}` },
+        ...(c.lat !== undefined && c.lng !== undefined ? [
+          { name: "geo.position", content: `${c.lat};${c.lng}` },
+          { name: "ICBM", content: `${c.lat}, ${c.lng}` },
+        ] : []),
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:url", content: url },
@@ -270,16 +272,7 @@ function CityPage() {
       <footer className="text-center py-8 text-sm text-muted-foreground px-4">
         <p className="font-semibold text-foreground">M.L Excellence</p>
         <p>Nicolet (QC) · Desserte : Mauricie & Centre-du-Québec · <a href="tel:+18199969022" className="hover:underline">819-996-9022</a></p>
-        <p className="mt-2">
-          <a
-            href="https://www.google.com/maps?cid=1541346873343242194"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-primary hover:underline"
-          >
-            Voir sur Google · Avis & horaires
-          </a>
-        </p>
+
         <p className="mt-3">© {new Date().getFullYear()} — M.L Excellence</p>
       </footer>
     </div>

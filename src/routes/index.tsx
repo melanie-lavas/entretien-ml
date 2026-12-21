@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import logoAsset from "@/assets/ml-excellence-logo.png.asset.json";
 import heroAsset from "@/assets/hero-immeubles.jpg.asset.json";
+import { BUSINESS_LINKS } from "@/lib/business-links";
 import { CITIES } from "@/lib/seo-locations";
 import { QuickLeadForm } from "@/components/quick-lead-form";
 import {
@@ -24,7 +25,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Nettoyage après construction partout en Mauricie et au Centre-du-Québec : on se déplace pour vos chantiers. Ménage résidentiel à Bécancour et Nicolet. Soumission gratuite en 24 h.",
+          "Ménage résidentiel et après construction à Nicolet, Bécancour, Saint-Célestin, Drummondville et Trois-Rivières. Soumission gratuite en 24 h.",
       },
       { name: "keywords", content: "ménage après chantier Bécancour, nettoyage après construction ménage résidentiel Bécancour, femme de ménage Nicolet, grand ménage Saint-Grégoire, entretien ménager résidentiel" },
       { name: "geo.region", content: "CA-QC" },
@@ -33,7 +34,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Nettoyage après construction partout en Mauricie et au Centre-du-Québec. Ménage résidentiel à Bécancour et Nicolet. Soumission gratuite.",
+          "Nettoyage après construction partout en Mauricie et au Centre-du-Québec. Ménage résidentiel à Nicolet, Bécancour, Saint-Célestin, Drummondville et Trois-Rivières. Soumission gratuite.",
       },
       { property: "og:url", content: "https://mlentretien.com/" },
       { property: "og:type", content: "website" },
@@ -44,7 +45,7 @@ export const Route = createFileRoute("/")({
       { property: "og:image:height", content: "630" },
       { name: "twitter:image", content: "https://mlentretien.com/og-home.jpg" },
       { name: "twitter:title", content: "M.L Excellence — Ménage résidentiel et après construction" },
-      { name: "twitter:description", content: "Après construction partout en Mauricie et au Centre-du-Québec. Ménage résidentiel à Bécancour et Nicolet. Soumission gratuite." },
+      { name: "twitter:description", content: "Après construction partout en Mauricie et au Centre-du-Québec. Ménage résidentiel à Nicolet, Bécancour, Saint-Célestin, Drummondville et Trois-Rivières. Soumission gratuite." },
     ],
     links: [{ rel: "canonical", href: "https://mlentretien.com/" }],
     scripts: [
@@ -70,12 +71,7 @@ export const Route = createFileRoute("/")({
             addressRegion: "QC",
             addressCountry: "CA",
           },
-          areaServed: [
-            { "@type": "City", name: "Bécancour" },
-            { "@type": "City", name: "Saint-Grégoire" },
-            { "@type": "City", name: "Nicolet" },
-            { "@type": "City", name: "Saint-Léonard-d’Aston" },
-          ],
+          areaServed: CITIES.map((city) => ({ "@type": "City", name: city.name })),
           priceRange: "$$",
           currenciesAccepted: "CAD",
           paymentAccepted: "Cash, Cheque, Interac e-Transfer",
@@ -105,11 +101,7 @@ export const Route = createFileRoute("/")({
               { "@type": "Offer", itemOffered: { "@type": "Service", name: "Contrat d'entretien résidentiel récurrent", areaServed: "Bécancour" } },
             ],
           },
-          sameAs: [
-            "https://www.google.com/maps?cid=1541346873343242194",
-            "https://www.instagram.com/melanie.2020.0/",
-            "https://www.facebook.com/share/1HFYuCVczx/?mibextid=wwXIfr",
-          ],
+          sameAs: Object.values(BUSINESS_LINKS),
         }),
       },
       {
@@ -123,7 +115,7 @@ export const Route = createFileRoute("/")({
               name: "Quelles régions desservez-vous ?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "M.L Excellence dessert Bécancour et tous ses secteurs — Saint-Grégoire, Sainte-Angèle-de-Laval, Sainte-Gertrude, Précieux-Sang — ainsi que Nicolet et Saint-Léonard-d’Aston. Pour les environs, la disponibilité est confirmée lors de la soumission.",
+                text: "M.L Excellence dessert Bécancour et tous ses secteurs — Saint-Grégoire, Sainte-Angèle-de-Laval, Sainte-Gertrude, Précieux-Sang — ainsi que Nicolet, Saint-Célestin, Saint-Pierre-les-Becquets, Saint-Sylvère, Saint-Léonard-d’Aston, Drummondville et Trois-Rivières. Pour les environs, la disponibilité est confirmée lors de la soumission.",
               },
             },
             {
@@ -176,7 +168,7 @@ const TRUST = [
 
 
 const FAQ = [
-  { q: "Quelles régions desservez-vous ?", a: "Bécancour et tous ses secteurs — Saint-Grégoire, Sainte-Angèle-de-Laval, Sainte-Gertrude, Précieux-Sang — ainsi que Nicolet et Saint-Léonard-d’Aston. Pour les environs, la disponibilité est confirmée lors de la soumission." },
+  { q: "Quelles régions desservez-vous ?", a: "Bécancour et tous ses secteurs — Saint-Grégoire, Sainte-Angèle-de-Laval, Sainte-Gertrude, Précieux-Sang — ainsi que Nicolet, Saint-Célestin, Saint-Pierre-les-Becquets, Saint-Sylvère, Saint-Léonard-d’Aston, Drummondville et Trois-Rivières. Pour les environs, la disponibilité est confirmée lors de la soumission." },
   { q: "Faites-vous le ménage résidentiel une seule fois ?", a: "Oui — ménage ponctuel, grand ménage ou contrat récurrent pour les maisons, condos et appartements de Bécancour et Nicolet." },
   { q: "La soumission est-elle vraiment gratuite ?", a: "Oui — toujours gratuite et sans engagement. Vous recevez un prix clair en moins de 24 h." },
   { q: "Êtes-vous assurés ?", a: "Oui, M.L Excellence est entièrement assurée en responsabilité civile." },
@@ -247,7 +239,7 @@ function Index() {
               </span>
             </h1>
             <p className="mt-5 text-lg text-muted-foreground max-w-md">
-              Ménage résidentiel ponctuel ou en contrat récurrent : grand ménage, entretien hebdomadaire ou aux 2 semaines, à Bécancour, Saint-Grégoire et Nicolet. Et pour vos chantiers : un nettoyage après construction prêt à livrer. Soumission gratuite en 30 secondes.
+              Ménage résidentiel ponctuel ou en contrat récurrent : grand ménage, entretien hebdomadaire ou aux 2 semaines, à Nicolet, Bécancour, Saint-Grégoire, Saint-Célestin, Drummondville et Trois-Rivières, selon les disponibilités. Et pour vos chantiers : un nettoyage après construction prêt à livrer. Soumission gratuite en 30 secondes.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
@@ -389,7 +381,7 @@ function Index() {
       {/* Villes desservies (SEO local) */}
       <section className="max-w-6xl mx-auto px-6 py-12">
         <h2 className="text-3xl font-bold text-center mb-2">Secteurs desservis</h2>
-        <p className="text-center text-muted-foreground mb-8">Nicolet, Bécancour, Saint-Grégoire et Saint-Léonard-d’Aston. Ailleurs en Mauricie ou au Centre-du-Québec ? Indiquez votre municipalité : nous confirmons la disponibilité et le déplacement avec votre soumission.</p>
+        <p className="text-center text-muted-foreground mb-8">Nicolet, Bécancour, Saint-Grégoire, Saint-Célestin, Saint-Pierre-les-Becquets, Saint-Sylvère, Saint-Léonard-d’Aston, Drummondville et Trois-Rivières. Ailleurs en Mauricie ou au Centre-du-Québec ? Indiquez votre municipalité : nous confirmons la disponibilité et le déplacement avec votre soumission.</p>
         <ul className="flex flex-wrap justify-center gap-2">
           {CITIES.map((c) => (
             <li key={c.slug}>
@@ -443,34 +435,7 @@ function Index() {
             </a>
           </p>
         </address>
-        <p className="mt-3">
-          <a
-            href="https://www.google.com/maps?cid=1541346873343242194"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-primary hover:underline font-medium"
-          >
-            Voir sur Google · Avis & horaires
-          </a>
-          {" · "}
-          <a
-            href="https://www.instagram.com/melanie.2020.0/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-primary hover:underline font-medium"
-          >
-            Suivez-nous sur Instagram
-          </a>
-          {" · "}
-          <a
-            href="https://www.facebook.com/share/1HFYuCVczx/?mibextid=wwXIfr"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-primary hover:underline font-medium"
-          >
-            Suivez-nous sur Facebook
-          </a>
-        </p>
+
         <p className="mt-4 text-xs">© {new Date().getFullYear()} M.L Excellence — Tous droits réservés</p>
       </footer>
     </div>

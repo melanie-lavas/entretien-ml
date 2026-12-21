@@ -43,7 +43,7 @@ const FAQ = [
   },
   {
     q: "Quels secteurs desservez-vous ?",
-    a: "Bécancour et tous ses secteurs — Saint-Grégoire, Sainte-Angèle-de-Laval, Sainte-Gertrude, Précieux-Sang — ainsi que Nicolet.",
+    a: "Bécancour et tous ses secteurs — Saint-Grégoire, Sainte-Angèle-de-Laval, Sainte-Gertrude, Précieux-Sang — ainsi que Nicolet, Saint-Célestin, Saint-Pierre-les-Becquets, Saint-Sylvère, Saint-Léonard-d’Aston, Drummondville et Trois-Rivières. Disponibilité et déplacement confirmés dans la soumission. L’entretien commercial est offert partout au Québec sur soumission.",
   },
   {
     q: "Êtes-vous assurés ?",
@@ -1253,7 +1253,7 @@ function SoumissionPage() {
       <footer className="text-center py-10 px-6 text-sm text-muted-foreground border-t border-border">
         <p className="font-bold text-foreground">M.L Excellence</p>
         <p className="mt-1">Services de propreté · Bécancour & Nicolet</p>
-        <p className="mt-2">Nicolet (QC) · Desserte : Bécancour et Nicolet · 819-996-9022</p>
+        <p className="mt-2">Nicolet (QC) · Desserte : Mauricie & Centre-du-Québec · 819-996-9022</p>
         <p className="mt-3">
           <Link to="/" className="hover:text-foreground">
             Accueil
@@ -1261,16 +1261,7 @@ function SoumissionPage() {
           ·{" "}
           <Link to="/services" className="hover:text-foreground">
             Services
-          </Link>{" "}
-          ·{" "}
-          <a
-            href="https://www.google.com/maps?cid=1541346873343242194"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-primary hover:underline"
-          >
-            Voir sur Google
-          </a>
+          </Link>
         </p>
       </footer>
     </div>

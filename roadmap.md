@@ -3,4 +3,7 @@
 - [x] Retirer le formulaire d’accueil en double et privilégier l’appel et la soumission rapide sur mobile et ordinateur.
 - [x] Ajouter Facebook au pied de page et aux données structurées; vérifier les contrôles SEO de base.
 - [x] Vérifier les pages locales, le sitemap, les secteurs confirmés et retirer la dernière mention visible de Gentilly.
-- [ ] Finaliser la validation Google sur business.google.com : Google ne propose aucune méthode exploitable par la connexion.
+- [ ] Finaliser la validation de la fiche Google : dernier statut connu en examen chez Google; sa décision reste nécessaire.
+
+- [x] Actualiser les secteurs confirmés, enrichir Nicolet et créer les pages Drummondville et Trois-Rivières.
+- [x] Harmoniser les liens officiels Google, Facebook et Instagram sur les pages publiques et vérifier les pages locales.

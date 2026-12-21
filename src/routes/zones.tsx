@@ -101,7 +101,7 @@ function ZonesPage() {
         <p className="mt-4 text-muted-foreground max-w-2xl">
           Basés à Nicolet, nous desservons Bécancour, Saint-Grégoire, Sainte-Angèle-de-Laval,
           Sainte-Gertrude, Précieux-Sang, Saint-Léonard-d’Aston, Saint-Célestin,
-          Saint-Pierre-les-Becquets et Saint-Sylvère. Ménage après construction ou rénovation,
+          Saint-Pierre-les-Becquets, Saint-Sylvère, Drummondville et Trois-Rivières. Ménage après construction ou rénovation,
           et ménage résidentiel, une fois ou en contrat récurrent. Pour les autres municipalités
           de la Mauricie et du Centre-du-Québec, précisez votre secteur afin de confirmer la
           disponibilité et les modalités de déplacement. L’entretien commercial est offert partout au Québec sur soumission.
@@ -195,15 +195,6 @@ function ZonesPage() {
             ·{" "}
             <a href="mailto:info.mlexcellance@gmail.com" className="hover:text-foreground">
               info.mlexcellance@gmail.com
-            </a>{" "}
-            ·{" "}
-            <a
-              href="https://www.google.com/maps?cid=1541346873343242194"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
-              Voir sur Google
             </a>
           </p>
         </div>

@@ -16,7 +16,7 @@ describe("quick lead validation", () => {
   test("accepts Saint-Grégoire", () => {
     assert.equal(leadSchema.safeParse({ ...valid, secteur: "Saint-Grégoire" }).success, true);
   });
-  for (const secteur of ["Saint-Célestin", "Saint-Pierre-les-Becquets", "Saint-Sylvère"]) {
+  for (const secteur of ["Bécancour (autre secteur)", "Saint-Célestin", "Saint-Pierre-les-Becquets", "Saint-Sylvère", "Drummondville", "Trois-Rivières"]) {
     test(`accepts the confirmed sector ${secteur}`, () => {
       assert.equal(leadSchema.safeParse({ ...valid, secteur }).success, true);
     });

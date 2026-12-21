@@ -126,6 +126,11 @@ export const CITIES: CityData[] = [  {
     region: "Centre-du-Québec",
     lat: 46.2225,
     lng: -72.6175,
+    metaTitle: "Ménage Nicolet | Résidentiel et chantier | M.L Excellence",
+    metaDescription: "Ménage résidentiel à Nicolet : entretien régulier, grand ménage et nettoyage après construction. Soumission gratuite en 24 h.",
+    h1: "Ménage résidentiel et après construction à Nicolet",
+    longform: ["Basée à Nicolet, notre équipe définit avec vous les tâches pour votre maison : cuisine, salles de bain, dépoussiérage et planchers. Choisissez une visite hebdomadaire, aux deux semaines ou mensuelle selon vos besoins et les disponibilités.", "Avant une vente, une fin de bail ou après des travaux, précisez la superficie, les pièces et les options souhaitées. Le nettoyage des armoires, des vitres intérieures et des planchers est défini dans la soumission."],
+    faq: [{ q: "Comment réserver un ménage à Nicolet ?", a: "Choisissez Nicolet dans le formulaire rapide et indiquez le service et la fréquence. Mélanie vous répond en moins de 24 h." }, { q: "Puis-je demander un ménage sans contrat ?", a: "Oui. Choisissez Grand ménage et Une seule fois. Les tâches sont précisées dans votre soumission gratuite." }],
     intro:
       "Basée à Nicolet, M.L Excellence est votre entreprise de ménage de proximité. Service rapide, équipe locale et tarifs justes pour le résidentiel comme pour l'après chantier. Nous connaissons votre coin — vous nous voyez sur la route presque tous les jours.",
     neighborhoods: ["Centre-ville Nicolet", "Nicolet-Sud", "Port-Saint-François"],
@@ -193,6 +198,52 @@ export const CITIES: CityData[] = [  {
       { q: "Est-ce possible de demander un nettoyage après rénovation ?", a: "Oui. Précisez les travaux réalisés, la superficie et les zones touchées par la poussière pour recevoir une soumission adaptée." },
     ],
   }
+, {
+    "slug": "drummondville",
+    "name": "Drummondville",
+    "region": "Centre-du-Québec",
+    "metaTitle": "Ménage Drummondville | Résidentiel et chantier | M.L Excellence",
+    "metaDescription": "Ménage à Drummondville : entretien résidentiel, grand ménage et nettoyage après construction. Demandez votre soumission gratuite.",
+    "h1": "Ménage résidentiel et après construction à Drummondville",
+    "intro": "Pour votre maison à Drummondville, précisez les pièces à entretenir, la fréquence et les options comme le four ou les armoires. M.L Excellence prépare un mandat adapté à votre logement.",
+    "neighborhoods": [
+        "Drummondville"
+    ],
+    "travelNote": "Disponibilité et modalités de déplacement confirmées dans la soumission.",
+    "longform": [
+        "Pour votre maison à Drummondville, précisez les pièces à entretenir, la fréquence et les options comme le four ou les armoires. Une visite ponctuelle ou un entretien récurrent peut être demandé.",
+        "Après une construction ou une rénovation, décrivez les travaux, la poussière à enlever et la date de livraison. Surfaces, rangements, vitres intérieures et planchers sont définis selon la soumission."
+    ],
+    "faq": [
+        {
+            "q": "Comment réserver à Drummondville ?",
+            "a": "Choisissez Drummondville dans le formulaire rapide. Mélanie répond en moins de 24 h; disponibilité et déplacement sont confirmés avant intervention."
+        }
+    ]
+},
+{
+    "slug": "trois-rivieres",
+    "name": "Trois-Rivières",
+    "region": "Mauricie",
+    "metaTitle": "Ménage Trois-Rivières | Résidentiel et chantier | M.L Excellence",
+    "metaDescription": "Ménage à Trois-Rivières : entretien résidentiel, grand ménage et nettoyage après construction. Demandez votre soumission gratuite.",
+    "h1": "Ménage résidentiel et après construction à Trois-Rivières",
+    "intro": "Pour une maison, un condo ou un appartement à Trois-Rivières, indiquez la superficie, les accès et la fréquence souhaitée. M.L Excellence prépare un mandat adapté à votre logement.",
+    "neighborhoods": [
+        "Trois-Rivières"
+    ],
+    "travelNote": "Disponibilité et modalités de déplacement confirmées dans la soumission.",
+    "longform": [
+        "Pour une maison, un condo ou un appartement à Trois-Rivières, indiquez la superficie, les accès et la fréquence souhaitée. Une visite ponctuelle ou un entretien récurrent peut être demandé.",
+        "Après une construction ou une rénovation, décrivez les travaux, la poussière à enlever et la date de livraison. Surfaces, rangements, vitres intérieures et planchers sont définis selon la soumission."
+    ],
+    "faq": [
+        {
+            "q": "Comment réserver à Trois-Rivières ?",
+            "a": "Choisissez Trois-Rivières dans le formulaire rapide. Mélanie répond en moins de 24 h; disponibilité et déplacement sont confirmés avant intervention."
+        }
+    ]
+}
 ];
 
 export const getCityBySlug = (slug: string) => CITIES.find((c) => c.slug === slug);
