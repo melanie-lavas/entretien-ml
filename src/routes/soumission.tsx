@@ -213,7 +213,7 @@ const soumissionSchema = z.object({
   sousSol: z.string().trim().max(10).optional().or(z.literal("")),
   garage: z.string().trim().max(10).optional().or(z.literal("")),
   serviceType: z.enum(["regulier", "grand-menage", "grand-menage-seul"], {
-    errorMap: () => ({ message: "Sélectionnez le service recherché" }),
+    error: "Sélectionnez le service recherché",
   }),
   depuisQuand: trimmed(120),
   accumulations: trimmed(500),
@@ -234,7 +234,7 @@ const soumissionSchema = z.object({
   acces: trimmed(300),
   consignes: trimmed(500),
   commentaires: trimmed(2000),
-  consent: z.literal(true, { errorMap: () => ({ message: "Consentement requis" }) }),
+  consent: z.literal(true, { error: "Consentement requis" }),
 });
 
 type FormState = {
